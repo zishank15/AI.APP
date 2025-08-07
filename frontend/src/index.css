@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Utility classes for forms/buttons */
+.form-input,
+.form-select,
+.form-textarea {
+  @apply w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded focus:ring-2 focus:ring-purple-400;
+  background: white;
+  color: #1F2937;
+}
+.dark .form-input,
+.dark .form-select,
+.dark .form-textarea {
+  background: #374151;
+  color: #F9FAFB;
+}
+
+.btn-primary {
+  @apply bg-purple-500 hover:bg-purple-600 text-white px-4 py-2 rounded-full transition transform hover:-translate-y-0.5;
+}
+.btn-secondary {
+  @apply bg-teal-400 hover:bg-teal-500 text-white px-4 py-2 rounded-full transition transform hover:-translate-y-0.5;
+}
+.toggle-btn {
+  @apply p-2 bg-gray-200 dark:bg-gray-700 rounded-full hover:bg-gray-300 dark:hover:bg-gray-600 transition;
+}
+.breathing-circle {
+  @apply w-24 h-24 bg-purple-500 dark:bg-purple-400 rounded-full flex items-center justify-center text-white font-bold;
+  animation: inhaleExhale 6s ease-in-out infinite;
+}
+@keyframes inhaleExhale {
+  0%,100% { transform: scale(1); }
+  50%    { transform: scale(1.4); }
+}
+
+.container { max-width: 1000px; }
